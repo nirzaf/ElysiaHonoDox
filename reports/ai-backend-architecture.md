@@ -1,5 +1,7 @@
 # AI-assisted backend architecture assessment
 
+See the [five-framework PostgreSQL comparison](postgres-framework-comparison.md) for Serverpod and Dart Frog alongside the original three frameworks.
+
 ## Executive recommendation
 
 | Rank | Framework | Best fit |
