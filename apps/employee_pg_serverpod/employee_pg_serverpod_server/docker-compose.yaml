@@ -1,0 +1,30 @@
+services:
+  # Development services
+  postgres:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: employee_pg_serverpod
+      POSTGRES_PASSWORD: "7yqzElCDpc3LC7qMYeTBYArn2yoRGWRq"
+    volumes:
+      - employee_pg_serverpod_data:/var/lib/postgresql/data
+
+
+  # Test services
+  postgres_test:
+    image: ghcr.io/serverpod/postgres:16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: employee_pg_serverpod_test
+      POSTGRES_PASSWORD: "5-Q0v_3crW9GVHR0-v40-BwDe3OjbDOO"
+    volumes:
+      - employee_pg_serverpod_test_data:/var/lib/postgresql/data
+
+
+volumes:
+  employee_pg_serverpod_data:
+  employee_pg_serverpod_test_data:

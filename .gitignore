@@ -41,6 +41,11 @@ data/
 .tools/
 apps/dox/.dart_tool/
 apps/dox/build/
+apps/pg-dart/.dart_tool/
+apps/pg-dart/build/
+apps/employee_pg_serverpod/**/.dart_tool/
+apps/employee_pg_serverpod/**/build/
+apps/employee_pg_serverpod/**/config/passwords.yaml
 *.sqlite
 *.sqlite-wal
 *.sqlite-shm

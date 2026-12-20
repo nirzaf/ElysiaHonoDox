@@ -2,6 +2,8 @@
 
 Three SQLite-backed Employee CRUD APIs, with source and AOT benchmarks for Elysia, Hono and Dox.
 
+The [five-framework PostgreSQL benchmark](reports/postgres/benchmark.md) also includes Serverpod and Dart Frog. See the [architecture comparison](reports/postgres-framework-comparison.md) and [benchmark setup](bench/postgres/README.md).
+
 ## Applications
 
 | Framework | Runtime | Default port |

@@ -1,0 +1,427 @@
+{
+  "environment": {
+    "date": "2026-12-20T11:03:18.359Z",
+    "os": "Windows",
+    "cpu": "AMD EPYC 7763 64-Core Processor                ",
+    "logicalCpus": 4,
+    "ramBytes": 17179398144,
+    "bun": "1.5.0",
+    "postgres": "16.16",
+    "dart": "3.14.4",
+    "mode": "Bun aot / Dart aot"
+  },
+  "config": {
+    "seconds": 5,
+    "warmupSeconds": 1,
+    "repeats": 2,
+    "levels": [
+      8,
+      32
+    ],
+    "selected": [
+      "hono"
+    ]
+  },
+  "results": [
+    {
+      "framework": "hono",
+      "kind": "crud",
+      "workers": 8,
+      "trial": 1,
+      "startupMs": 403.3103,
+      "elapsedMs": 5008.0075,
+      "reqPerSecond": 3975.633023712525,
+      "overall": {
+        "count": 19910,
+        "errors": 0,
+        "meanMs": 2.0091196484178675,
+        "p50Ms": 2.3,
+        "p95Ms": 3.9,
+        "p99Ms": 6.3
+      },
+      "operations": {
+        "create": {
+          "count": 3982,
+          "errors": 0,
+          "meanMs": 3.2337141637368196,
+          "p50Ms": 3.1,
+          "p95Ms": 4.5,
+          "p99Ms": 7.5
+        },
+        "get": {
+          "count": 3982,
+          "errors": 0,
+          "meanMs": 0.625179357106978,
+          "p50Ms": 0.6,
+          "p95Ms": 0.9,
+          "p99Ms": 1.8
+        },
+        "patch": {
+          "count": 3982,
+          "errors": 0,
+          "meanMs": 2.806542265193365,
+          "p50Ms": 2.6,
+          "p95Ms": 4.3,
+          "p99Ms": 7.1
+        },
+        "list": {
+          "count": 3982,
+          "errors": 0,
+          "meanMs": 0.638510873932682,
+          "p50Ms": 0.6,
+          "p95Ms": 1,
+          "p99Ms": 1.7
+        },
+        "delete": {
+          "count": 3982,
+          "errors": 0,
+          "meanMs": 2.741651582119545,
+          "p50Ms": 2.5,
+          "p95Ms": 4.2,
+          "p99Ms": 6.7
+        }
+      },
+      "errors": [],
+      "processCpuSeconds": 2.828125,
+      "rssBytes": 176230400,
+      "peakWorkingSetBytes": 184393728,
+      "processIds": [
+        7536
+      ]
+    },
+    {
+      "framework": "hono",
+      "kind": "report",
+      "workers": 8,
+      "trial": 1,
+      "startupMs": 403.3103,
+      "elapsedMs": 5072.1211,
+      "reqPerSecond": 27.404708456192026,
+      "overall": {
+        "count": 139,
+        "errors": 0,
+        "meanMs": 290.60376330935264,
+        "p50Ms": 231.6,
+        "p95Ms": 571.2,
+        "p99Ms": 697.2
+      },
+      "operations": {
+        "report": {
+          "count": 139,
+          "errors": 0,
+          "meanMs": 290.60376330935264,
+          "p50Ms": 231.6,
+          "p95Ms": 571.2,
+          "p99Ms": 697.2
+        }
+      },
+      "errors": [],
+      "processCpuSeconds": 0.0625,
+      "rssBytes": 174329856,
+      "peakWorkingSetBytes": 184393728,
+      "processIds": [
+        7536
+      ]
+    },
+    {
+      "framework": "hono",
+      "kind": "crud",
+      "workers": 32,
+      "trial": 1,
+      "startupMs": 403.3103,
+      "elapsedMs": 5019.016,
+      "reqPerSecond": 5175.3172334975625,
+      "overall": {
+        "count": 25975,
+        "errors": 0,
+        "meanMs": 6.170615622714158,
+        "p50Ms": 6.1,
+        "p95Ms": 11.5,
+        "p99Ms": 14.2
+      },
+      "operations": {
+        "create": {
+          "count": 5195,
+          "errors": 0,
+          "meanMs": 7.287296419634281,
+          "p50Ms": 6.8,
+          "p95Ms": 12.1,
+          "p99Ms": 14.8
+        },
+        "get": {
+          "count": 5195,
+          "errors": 0,
+          "meanMs": 4.269243926852747,
+          "p50Ms": 3.6,
+          "p95Ms": 8.7,
+          "p99Ms": 11.2
+        },
+        "patch": {
+          "count": 5195,
+          "errors": 0,
+          "meanMs": 7.549332820019209,
+          "p50Ms": 7.5,
+          "p95Ms": 12.3,
+          "p99Ms": 14.7
+        },
+        "list": {
+          "count": 5195,
+          "errors": 0,
+          "meanMs": 4.284298691049085,
+          "p50Ms": 3.5,
+          "p95Ms": 8.9,
+          "p99Ms": 11.3
+        },
+        "delete": {
+          "count": 5195,
+          "errors": 0,
+          "meanMs": 7.46290625601541,
+          "p50Ms": 7.3,
+          "p95Ms": 12.3,
+          "p99Ms": 15
+        }
+      },
+      "errors": [],
+      "processCpuSeconds": 2.6875,
+      "rssBytes": 174092288,
+      "peakWorkingSetBytes": 187207680,
+      "processIds": [
+        7536
+      ]
+    },
+    {
+      "framework": "hono",
+      "kind": "report",
+      "workers": 32,
+      "trial": 1,
+      "startupMs": 403.3103,
+      "elapsedMs": 6066.825000000001,
+      "reqPerSecond": 30.658540505124176,
+      "overall": {
+        "count": 186,
+        "errors": 0,
+        "meanMs": 953.2265591397849,
+        "p50Ms": 807.1,
+        "p95Ms": 1782.9,
+        "p99Ms": 2401.1
+      },
+      "operations": {
+        "report": {
+          "count": 186,
+          "errors": 0,
+          "meanMs": 953.2265591397849,
+          "p50Ms": 807.1,
+          "p95Ms": 1782.9,
+          "p99Ms": 2401.1
+        }
+      },
+      "errors": [],
+      "processCpuSeconds": 0.03125,
+      "rssBytes": 174645248,
+      "peakWorkingSetBytes": 187207680,
+      "processIds": [
+        7536
+      ]
+    },
+    {
+      "framework": "hono",
+      "kind": "crud",
+      "workers": 8,
+      "trial": 2,
+      "startupMs": 320.28869999999733,
+      "elapsedMs": 5007.844499999999,
+      "reqPerSecond": 3507.4970878189215,
+      "overall": {
+        "count": 17565,
+        "errors": 0,
+        "meanMs": 2.2759754796470038,
+        "p50Ms": 2.3,
+        "p95Ms": 5,
+        "p99Ms": 8.8
+      },
+      "operations": {
+        "create": {
+          "count": 3513,
+          "errors": 0,
+          "meanMs": 3.431509222886348,
+          "p50Ms": 3,
+          "p95Ms": 6.2,
+          "p99Ms": 9.6
+        },
+        "get": {
+          "count": 3513,
+          "errors": 0,
+          "meanMs": 0.788710190720146,
+          "p50Ms": 0.6,
+          "p95Ms": 1.7,
+          "p99Ms": 3.9
+        },
+        "patch": {
+          "count": 3513,
+          "errors": 0,
+          "meanMs": 3.1970143467122103,
+          "p50Ms": 2.7,
+          "p95Ms": 6.1,
+          "p99Ms": 10
+        },
+        "list": {
+          "count": 3513,
+          "errors": 0,
+          "meanMs": 0.8271771135781554,
+          "p50Ms": 0.7,
+          "p95Ms": 1.9,
+          "p99Ms": 4.1
+        },
+        "delete": {
+          "count": 3513,
+          "errors": 0,
+          "meanMs": 3.1354665243381588,
+          "p50Ms": 2.7,
+          "p95Ms": 6,
+          "p99Ms": 10.3
+        }
+      },
+      "errors": [],
+      "processCpuSeconds": 2.5625,
+      "rssBytes": 17616896,
+      "peakWorkingSetBytes": 27447296,
+      "processIds": [
+        10688
+      ]
+    },
+    {
+      "framework": "hono",
+      "kind": "report",
+      "workers": 8,
+      "trial": 2,
+      "startupMs": 320.28869999999733,
+      "elapsedMs": 5170.1947,
+      "reqPerSecond": 27.078283918398665,
+      "overall": {
+        "count": 140,
+        "errors": 0,
+        "meanMs": 293.0340749999996,
+        "p50Ms": 236.5,
+        "p95Ms": 585.5,
+        "p99Ms": 763.3
+      },
+      "operations": {
+        "report": {
+          "count": 140,
+          "errors": 0,
+          "meanMs": 293.0340749999996,
+          "p50Ms": 236.5,
+          "p95Ms": 585.5,
+          "p99Ms": 763.3
+        }
+      },
+      "errors": [],
+      "processCpuSeconds": 0.046875,
+      "rssBytes": 17981440,
+      "peakWorkingSetBytes": 27447296,
+      "processIds": [
+        10688
+      ]
+    },
+    {
+      "framework": "hono",
+      "kind": "crud",
+      "workers": 32,
+      "trial": 2,
+      "startupMs": 320.28869999999733,
+      "elapsedMs": 5018.3778999999995,
+      "reqPerSecond": 5230.773872170927,
+      "overall": {
+        "count": 26250,
+        "errors": 0,
+        "meanMs": 6.107051508571449,
+        "p50Ms": 6,
+        "p95Ms": 11.4,
+        "p99Ms": 14.9
+      },
+      "operations": {
+        "create": {
+          "count": 5250,
+          "errors": 0,
+          "meanMs": 7.2120427619047645,
+          "p50Ms": 6.7,
+          "p95Ms": 12.2,
+          "p99Ms": 16.5
+        },
+        "get": {
+          "count": 5250,
+          "errors": 0,
+          "meanMs": 4.230240133333348,
+          "p50Ms": 3.5,
+          "p95Ms": 8.8,
+          "p99Ms": 11.9
+        },
+        "patch": {
+          "count": 5250,
+          "errors": 0,
+          "meanMs": 7.45188990476193,
+          "p50Ms": 7.2,
+          "p95Ms": 12.4,
+          "p99Ms": 15.7
+        },
+        "list": {
+          "count": 5250,
+          "errors": 0,
+          "meanMs": 4.208640838095225,
+          "p50Ms": 3.5,
+          "p95Ms": 8.6,
+          "p99Ms": 11
+        },
+        "delete": {
+          "count": 5250,
+          "errors": 0,
+          "meanMs": 7.432443904761856,
+          "p50Ms": 7.5,
+          "p95Ms": 12.3,
+          "p99Ms": 15.4
+        }
+      },
+      "errors": [],
+      "processCpuSeconds": 2.578125,
+      "rssBytes": 20066304,
+      "peakWorkingSetBytes": 28545024,
+      "processIds": [
+        10688
+      ]
+    },
+    {
+      "framework": "hono",
+      "kind": "report",
+      "workers": 32,
+      "trial": 2,
+      "startupMs": 320.28869999999733,
+      "elapsedMs": 6376.097000000002,
+      "reqPerSecond": 24.623213856376395,
+      "overall": {
+        "count": 157,
+        "errors": 0,
+        "meanMs": 1174.1911859872607,
+        "p50Ms": 1027.5,
+        "p95Ms": 2176.8,
+        "p99Ms": 2396.1
+      },
+      "operations": {
+        "report": {
+          "count": 157,
+          "errors": 0,
+          "meanMs": 1174.1911859872607,
+          "p50Ms": 1027.5,
+          "p95Ms": 2176.8,
+          "p99Ms": 2396.1
+        }
+      },
+      "errors": [],
+      "processCpuSeconds": 0.0625,
+      "rssBytes": 18661376,
+      "peakWorkingSetBytes": 28545024,
+      "processIds": [
+        10688
+      ]
+    }
+  ]
+}

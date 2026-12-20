@@ -1,0 +1,27 @@
+apiServer:
+  port: 3416
+  publicHost: 127.0.0.1
+  publicPort: 3416
+  publicScheme: http
+insightsServer:
+  port: 3417
+  publicHost: 127.0.0.1
+  publicPort: 3417
+  publicScheme: http
+webServer:
+  port: 3415
+  publicHost: 127.0.0.1
+  publicPort: 3415
+  publicScheme: http
+database:
+  host: 127.0.0.1
+  port: 55439
+  name: employee_bench
+  user: benchuser
+  requireSsl: false
+  maxConnectionCount: 10
+sessionLogs:
+  consoleEnabled: false
+  persistentEnabled: false
+futureCall:
+  enabled: false

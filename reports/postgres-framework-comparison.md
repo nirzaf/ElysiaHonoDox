@@ -1,6 +1,6 @@
 # Production backend comparison with PostgreSQL
 
-This extends the [AI-assisted architecture assessment](ai-backend-architecture.md) to Serverpod and Dart Frog. It compares the five frameworks for AI-assisted development and PostgreSQL-backed APIs. The [existing benchmark](dox/comparison.md) measured only Elysia, Hono and Dox with SQLite. **No five-way or PostgreSQL performance benchmark has been run.**
+This extends the [AI-assisted architecture assessment](ai-backend-architecture.md) to Serverpod and Dart Frog. It compares the five frameworks for AI-assisted development and PostgreSQL-backed APIs. See the [PostgreSQL benchmark](postgres/benchmark.md) for measured five-way results and the [SQLite benchmark](dox/comparison.md) for the earlier three-way results.
 
 ## Architecture and AI workflows
 
@@ -49,17 +49,17 @@ Scores are directional. Actual token use depends on the task, model, context sel
 
 ## Performance evidence
 
-| Framework | SQLite AOT req/s at 128 workers | Peak RSS | PostgreSQL req/s |
+| Framework | SQLite AOT req/s at 128 workers | SQLite peak RSS | PostgreSQL CRUD req/s at 32 workers | PostgreSQL join/aggregate req/s at 32 workers |
 |---|---:|---:|---|
-| Hono | 6,499 | 27.4 MiB | Not measured |
-| Elysia | 6,133 | 31.6 MiB | Not measured |
-| Dox | 12,452 | 21.0 MiB | Not measured |
-| Serverpod | Not measured | Not measured | Not measured |
-| Dart Frog | Not measured | Not measured | Not measured |
+| Hono | 6,499 | 27.4 MiB | 5,203 | 27.6 |
+| Elysia | 6,133 | 31.6 MiB | 5,534 | 29.0 |
+| Dox | 12,452 | 21.0 MiB | 14.4 | 12.1 |
+| Serverpod | Not measured | Not measured | 177.7 | 31.0 |
+| Dart Frog | Not measured | Not measured | 1,743 | 31.5 |
 
-The SQLite results are single-trial Windows measurements using Bun AOT or Dart AOT. They do not measure Serverpod or Dart Frog. Serverpod 4.2 documents a Relic 2 native web core, but vendor HTTP benchmarks do not establish comparable PostgreSQL CRUD performance. [Serverpod 4.2 release](https://serverpod.dev/blog/serverpod-4-2)
+The SQLite results are single-trial Windows measurements. PostgreSQL values are medians of two five-second AOT trials on Windows with 100,000 seeded employees. Bun AOT trials ran separately. Dox used the Dart postgres driver after its native driver failed to complete a standalone query on this host. Its unusually low CRUD rate warrants further investigation. Heavy aggregation narrowed the gap considerably. See [latency, memory, CPU and limitations](postgres/benchmark.md).
 
-For a fair PostgreSQL test, use one database instance, identical schemas, indexes, SQL semantics, payloads, pool limits and durability settings. Test indexed reads, joins, writes and paginated lists at multiple concurrency levels. Use production AOT builds, record database CPU and pool waits alongside application RSS, errors, throughput and p95/p99, and repeat trials. For Serverpod compare HTTP routes for REST parity and test generated RPC separately. Disable or align per-request logging and account for any framework session work.
+The test used one database, equivalent SQL, 10-connection pools, HTTP REST routes and disabled Serverpod session logging. Database CPU and pool waits remain unmeasured. Repeat on Linux with longer runs, native Dox driver coverage and database telemetry. Test Serverpod generated RPC separately from REST.
 
 ## Recommendations
 

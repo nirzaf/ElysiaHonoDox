@@ -1,0 +1,8 @@
+name: employee_pg_dart
+publish_to: none
+environment:
+  sdk: ^3.13.0
+dependencies:
+  dox_core: 3.2.20
+  dart_frog: ^1.2.8
+  postgres: ^3.7.2
