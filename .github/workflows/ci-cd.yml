@@ -28,7 +28,15 @@ jobs:
       DART_PATH: dart
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 'lts/*'
+          check-latest: true
+          package-manager-cache: false
+      - name: Show Node.js version
+        run: node --version
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
         with:
@@ -69,14 +77,14 @@ jobs:
         run: bun test tests/crud.test.ts
       - name: Deliver Bun artifact
         if: matrix.framework != 'dox'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.framework }}-linux-aot
           path: dist/aot/${{ matrix.framework }}
           if-no-files-found: error
       - name: Deliver Dox artifact
         if: matrix.framework == 'dox'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dox-linux-aot
           path: apps/dox/build/cli/bundle/
