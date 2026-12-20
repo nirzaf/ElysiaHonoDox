@@ -217,6 +217,10 @@ Windows allocated file bytes, measured independently per framework. Source insta
 [Disk measurement method](reports/disk-usage.md) · [Raw disk data](reports/disk-usage.json)
 <!-- benchmarks:end -->
 
+## Architecture assessment
+
+[AI-assisted backend architecture report](reports/ai-backend-architecture.md) compares agent readiness, guardrails, portability and performance.
+
 ## GitHub Actions CI and delivery
 
 The [workflow](.github/workflows/ci-cd.yml) runs a parallel Linux job per framework. It selects the latest Node.js LTS with `lts/*` and `check-latest: true`, then sets up Bun and Dart as needed. Each job installs dependencies, checks the source, tests the API, builds AOT, tests the executable and uploads a downloadable artifact. There is no production deployment.
