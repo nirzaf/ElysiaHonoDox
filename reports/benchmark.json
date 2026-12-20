@@ -1,0 +1,539 @@
+{
+  "environment": {
+    "date": "2026-12-20T06:09:56.315Z",
+    "bun": "1.5.0",
+    "os": "win32 10.0.19044",
+    "arch": "x64",
+    "cpu": "AMD EPYC 7763 64-Core Processor                ",
+    "logicalCpus": 4,
+    "ramBytes": 17179398144
+  },
+  "config": {
+    "duration": 28,
+    "warmup": 2,
+    "levels": [
+      8,
+      32,
+      128
+    ],
+    "repeats": 1
+  },
+  "results": [
+    {
+      "framework": "elysia",
+      "concurrency": 8,
+      "trial": 1,
+      "elapsedMs": 28003.6058,
+      "requestsPerSecond": 6305.795091573528,
+      "overall": {
+        "count": 176585,
+        "errors": 0,
+        "meanMs": 1.2669421830846217,
+        "p50Ms": 1,
+        "p95Ms": 2,
+        "p99Ms": 14.5,
+        "maxMs": 34.92290000000139
+      },
+      "byOperation": {
+        "create": {
+          "count": 35317,
+          "errors": 0,
+          "meanMs": 1.308414134835922,
+          "p50Ms": 1,
+          "p95Ms": 2.1,
+          "p99Ms": 15.7,
+          "maxMs": 26.60059999999976
+        },
+        "get": {
+          "count": 35317,
+          "errors": 0,
+          "meanMs": 1.1832619333465462,
+          "p50Ms": 0.9,
+          "p95Ms": 1.9,
+          "p99Ms": 13.9,
+          "maxMs": 34.92290000000139
+        },
+        "patch": {
+          "count": 35317,
+          "errors": 0,
+          "meanMs": 1.277047277515072,
+          "p50Ms": 1,
+          "p95Ms": 2,
+          "p99Ms": 14.7,
+          "maxMs": 34.1095000000023
+        },
+        "list": {
+          "count": 35317,
+          "errors": 0,
+          "meanMs": 1.372523249426624,
+          "p50Ms": 1,
+          "p95Ms": 2.1,
+          "p99Ms": 16.5,
+          "maxMs": 33.08050000000003
+        },
+        "delete": {
+          "count": 35317,
+          "errors": 0,
+          "meanMs": 1.193464320299003,
+          "p50Ms": 1,
+          "p95Ms": 2,
+          "p99Ms": 4.2,
+          "maxMs": 25.146999999999935
+        }
+      },
+      "failures": 0,
+      "examples": [],
+      "server": {
+        "elapsedMs": 28005.2018,
+        "cpuMicroseconds": {
+          "user": 11593750,
+          "system": 12828125
+        },
+        "peakMemoryBytes": {
+          "rss": 50810880,
+          "heapTotal": 6965248,
+          "heapUsed": 12570248,
+          "external": 11942040,
+          "arrayBuffers": 104
+        },
+        "endMemoryBytes": {
+          "rss": 42385408,
+          "heapTotal": 4507648,
+          "heapUsed": 1977304,
+          "external": 714600,
+          "arrayBuffers": 104
+        }
+      }
+    },
+    {
+      "framework": "hono",
+      "concurrency": 8,
+      "trial": 1,
+      "elapsedMs": 28002.6904,
+      "requestsPerSecond": 6002.994626544884,
+      "overall": {
+        "count": 168100,
+        "errors": 0,
+        "meanMs": 1.3308762230815119,
+        "p50Ms": 1,
+        "p95Ms": 2.2,
+        "p99Ms": 15.3,
+        "maxMs": 105.36120000000665
+      },
+      "byOperation": {
+        "create": {
+          "count": 33620,
+          "errors": 0,
+          "meanMs": 1.3736069750148763,
+          "p50Ms": 1.1,
+          "p95Ms": 2.2,
+          "p99Ms": 16.1,
+          "maxMs": 105.36120000000665
+        },
+        "get": {
+          "count": 33620,
+          "errors": 0,
+          "meanMs": 1.2552143129089814,
+          "p50Ms": 0.9,
+          "p95Ms": 2.1,
+          "p99Ms": 15.4,
+          "maxMs": 105.346000000005
+        },
+        "patch": {
+          "count": 33620,
+          "errors": 0,
+          "meanMs": 1.3451272010707842,
+          "p50Ms": 1.1,
+          "p95Ms": 2.1,
+          "p99Ms": 15.2,
+          "maxMs": 105.35710000000108
+        },
+        "list": {
+          "count": 33620,
+          "errors": 0,
+          "meanMs": 1.4206174003568814,
+          "p50Ms": 1,
+          "p95Ms": 2.3,
+          "p99Ms": 16.6,
+          "maxMs": 52.755300000004354
+        },
+        "delete": {
+          "count": 33620,
+          "errors": 0,
+          "meanMs": 1.259815226055948,
+          "p50Ms": 1,
+          "p95Ms": 2.2,
+          "p99Ms": 4.5,
+          "maxMs": 105.30810000000201
+        }
+      },
+      "failures": 0,
+      "examples": [],
+      "server": {
+        "elapsedMs": 28004.364800000003,
+        "cpuMicroseconds": {
+          "user": 10765625,
+          "system": 13593750
+        },
+        "peakMemoryBytes": {
+          "rss": 43773952,
+          "heapTotal": 6735872,
+          "heapUsed": 14306573,
+          "external": 14646653,
+          "arrayBuffers": 0
+        },
+        "endMemoryBytes": {
+          "rss": 40525824,
+          "heapTotal": 3901440,
+          "heapUsed": 5470067,
+          "external": 5389123,
+          "arrayBuffers": 0
+        }
+      }
+    },
+    {
+      "framework": "elysia",
+      "concurrency": 32,
+      "trial": 1,
+      "elapsedMs": 28013.282499999994,
+      "requestsPerSecond": 6283.269374090667,
+      "overall": {
+        "count": 176015,
+        "errors": 0,
+        "meanMs": 5.090391143936517,
+        "p50Ms": 4.1,
+        "p95Ms": 9.8,
+        "p99Ms": 23.3,
+        "maxMs": 37.450500000006286
+      },
+      "byOperation": {
+        "create": {
+          "count": 35203,
+          "errors": 0,
+          "meanMs": 5.163286160270433,
+          "p50Ms": 4.1,
+          "p95Ms": 10.1,
+          "p99Ms": 23.5,
+          "maxMs": 34.0677999999898
+        },
+        "get": {
+          "count": 35203,
+          "errors": 0,
+          "meanMs": 5.085118629094048,
+          "p50Ms": 4,
+          "p95Ms": 10.5,
+          "p99Ms": 23.6,
+          "maxMs": 35.143700000000536
+        },
+        "patch": {
+          "count": 35203,
+          "errors": 0,
+          "meanMs": 5.0784561798710195,
+          "p50Ms": 4.1,
+          "p95Ms": 9.4,
+          "p99Ms": 23.3,
+          "maxMs": 34.18189999999595
+        },
+        "list": {
+          "count": 35203,
+          "errors": 0,
+          "meanMs": 5.1444139561968765,
+          "p50Ms": 4.1,
+          "p95Ms": 15.6,
+          "p99Ms": 23.3,
+          "maxMs": 37.450500000006286
+        },
+        "delete": {
+          "count": 35203,
+          "errors": 0,
+          "meanMs": 4.980680794250449,
+          "p50Ms": 4.1,
+          "p95Ms": 8.5,
+          "p99Ms": 23,
+          "maxMs": 34.95239999999467
+        }
+      },
+      "failures": 0,
+      "examples": [],
+      "server": {
+        "elapsedMs": 28015.2447,
+        "cpuMicroseconds": {
+          "user": 10718750,
+          "system": 13937500
+        },
+        "peakMemoryBytes": {
+          "rss": 51838976,
+          "heapTotal": 6948864,
+          "heapUsed": 13573471,
+          "external": 12162207,
+          "arrayBuffers": 104
+        },
+        "endMemoryBytes": {
+          "rss": 45486080,
+          "heapTotal": 6326272,
+          "heapUsed": 9532993,
+          "external": 8197777,
+          "arrayBuffers": 104
+        }
+      }
+    },
+    {
+      "framework": "hono",
+      "concurrency": 32,
+      "trial": 1,
+      "elapsedMs": 28014.421399999992,
+      "requestsPerSecond": 6233.396631921873,
+      "overall": {
+        "count": 174625,
+        "errors": 0,
+        "meanMs": 5.130937307372966,
+        "p50Ms": 4.2,
+        "p95Ms": 9.8,
+        "p99Ms": 23.7,
+        "maxMs": 42.43639999999141
+      },
+      "byOperation": {
+        "create": {
+          "count": 34925,
+          "errors": 0,
+          "meanMs": 5.288263049391539,
+          "p50Ms": 4.3,
+          "p95Ms": 10.7,
+          "p99Ms": 24.3,
+          "maxMs": 35.64899999999034
+        },
+        "get": {
+          "count": 34925,
+          "errors": 0,
+          "meanMs": 5.097047215461699,
+          "p50Ms": 4.1,
+          "p95Ms": 13.3,
+          "p99Ms": 23.5,
+          "maxMs": 36.93619999999646
+        },
+        "patch": {
+          "count": 34925,
+          "errors": 0,
+          "meanMs": 4.987893855404409,
+          "p50Ms": 4.2,
+          "p95Ms": 8.6,
+          "p99Ms": 23.5,
+          "maxMs": 42.43639999999141
+        },
+        "list": {
+          "count": 34925,
+          "errors": 0,
+          "meanMs": 5.289055040801723,
+          "p50Ms": 4.2,
+          "p95Ms": 17.4,
+          "p99Ms": 23.9,
+          "maxMs": 38.3523000000132
+        },
+        "delete": {
+          "count": 34925,
+          "errors": 0,
+          "meanMs": 4.992427375805269,
+          "p50Ms": 4.2,
+          "p95Ms": 8.4,
+          "p99Ms": 23,
+          "maxMs": 38.302799999990384
+        }
+      },
+      "failures": 0,
+      "examples": [],
+      "server": {
+        "elapsedMs": 28016.6119,
+        "cpuMicroseconds": {
+          "user": 11609375,
+          "system": 13078125
+        },
+        "peakMemoryBytes": {
+          "rss": 42479616,
+          "heapTotal": 6686720,
+          "heapUsed": 15696240,
+          "external": 15411168,
+          "arrayBuffers": 0
+        },
+        "endMemoryBytes": {
+          "rss": 41365504,
+          "heapTotal": 5441536,
+          "heapUsed": 8204782,
+          "external": 8455150,
+          "arrayBuffers": 0
+        }
+      }
+    },
+    {
+      "framework": "elysia",
+      "concurrency": 128,
+      "trial": 1,
+      "elapsedMs": 28062.6988,
+      "requestsPerSecond": 6726.544775515319,
+      "overall": {
+        "count": 188765,
+        "errors": 0,
+        "meanMs": 19.01577629221567,
+        "p50Ms": 16.5,
+        "p95Ms": 36.5,
+        "p99Ms": 40.8,
+        "maxMs": 69.96300000000338
+      },
+      "byOperation": {
+        "create": {
+          "count": 37753,
+          "errors": 0,
+          "meanMs": 17.647004256615354,
+          "p50Ms": 15.1,
+          "p95Ms": 35.3,
+          "p99Ms": 38.1,
+          "maxMs": 52.64300000001094
+        },
+        "get": {
+          "count": 37753,
+          "errors": 0,
+          "meanMs": 18.189486462002904,
+          "p50Ms": 16.2,
+          "p95Ms": 36.1,
+          "p99Ms": 40.8,
+          "maxMs": 51.54070000001229
+        },
+        "patch": {
+          "count": 37753,
+          "errors": 0,
+          "meanMs": 18.561858514555045,
+          "p50Ms": 15.8,
+          "p95Ms": 37,
+          "p99Ms": 41.4,
+          "maxMs": 64.48450000000594
+        },
+        "list": {
+          "count": 37753,
+          "errors": 0,
+          "meanMs": 20.595307996715704,
+          "p50Ms": 16.8,
+          "p95Ms": 37.6,
+          "p99Ms": 41.6,
+          "maxMs": 69.96300000000338
+        },
+        "delete": {
+          "count": 37753,
+          "errors": 0,
+          "meanMs": 20.085224231186942,
+          "p50Ms": 17.9,
+          "p95Ms": 36.1,
+          "p99Ms": 40.5,
+          "maxMs": 69.95169999999052
+        }
+      },
+      "failures": 0,
+      "examples": [],
+      "server": {
+        "elapsedMs": 28065.1517,
+        "cpuMicroseconds": {
+          "user": 10921875,
+          "system": 13781250
+        },
+        "peakMemoryBytes": {
+          "rss": 50532352,
+          "heapTotal": 6932480,
+          "heapUsed": 12071854,
+          "external": 11265486,
+          "arrayBuffers": 104
+        },
+        "endMemoryBytes": {
+          "rss": 45768704,
+          "heapTotal": 4556800,
+          "heapUsed": 3697716,
+          "external": 2694388,
+          "arrayBuffers": 104
+        }
+      }
+    },
+    {
+      "framework": "hono",
+      "concurrency": 128,
+      "trial": 1,
+      "elapsedMs": 28078.7555,
+      "requestsPerSecond": 6056.536230745697,
+      "overall": {
+        "count": 170060,
+        "errors": 0,
+        "meanMs": 21.11477972009807,
+        "p50Ms": 17.8,
+        "p95Ms": 38.1,
+        "p99Ms": 45.7,
+        "maxMs": 84.18030000000726
+      },
+      "byOperation": {
+        "create": {
+          "count": 34012,
+          "errors": 0,
+          "meanMs": 22.066869246148308,
+          "p50Ms": 18.5,
+          "p95Ms": 38.9,
+          "p99Ms": 46.5,
+          "maxMs": 83.97529999999097
+        },
+        "get": {
+          "count": 34012,
+          "errors": 0,
+          "meanMs": 20.651269590144672,
+          "p50Ms": 17.6,
+          "p95Ms": 37.6,
+          "p99Ms": 45.8,
+          "maxMs": 84.11259999999311
+        },
+        "patch": {
+          "count": 34012,
+          "errors": 0,
+          "meanMs": 20.28422046042585,
+          "p50Ms": 17.3,
+          "p95Ms": 37.7,
+          "p99Ms": 45.5,
+          "maxMs": 84.18030000000726
+        },
+        "list": {
+          "count": 34012,
+          "errors": 0,
+          "meanMs": 21.715586557685285,
+          "p50Ms": 17.8,
+          "p95Ms": 38.7,
+          "p99Ms": 47.2,
+          "maxMs": 84.17929999998887
+        },
+        "delete": {
+          "count": 34012,
+          "errors": 0,
+          "meanMs": 20.855952746089667,
+          "p50Ms": 17.8,
+          "p95Ms": 37.8,
+          "p99Ms": 43.7,
+          "maxMs": 83.97339999998803
+        }
+      },
+      "failures": 0,
+      "examples": [],
+      "server": {
+        "elapsedMs": 28081.9059,
+        "cpuMicroseconds": {
+          "user": 10171875,
+          "system": 14031250
+        },
+        "peakMemoryBytes": {
+          "rss": 42688512,
+          "heapTotal": 6752256,
+          "heapUsed": 16337772,
+          "external": 15944348,
+          "arrayBuffers": 0
+        },
+        "endMemoryBytes": {
+          "rss": 40722432,
+          "heapTotal": 4933632,
+          "heapUsed": 891260,
+          "external": 1033308,
+          "arrayBuffers": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+name: employee_dox
+publish_to: none
+environment:
+  sdk: ^3.13.0
+dependencies:
+  dox_core: 3.2.20
+  sqlite3: ^3.0.0
+  ffi: ^2.1.0

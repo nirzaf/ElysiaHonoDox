@@ -1,0 +1,6 @@
+{
+  "name": "@employee/hono",
+  "private": true,
+  "type": "module",
+  "dependencies": { "hono": "5.0.3" }
+}

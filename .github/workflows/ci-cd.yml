@@ -1,0 +1,83 @@
+name: CI and artifact delivery
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - README.md
+      - reports/**
+  pull_request:
+    paths-ignore:
+      - README.md
+      - reports/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.framework }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        framework: [elysia, hono, dox]
+    env:
+      TEST_FRAMEWORK: ${{ matrix.framework }}
+      DART_PATH: dart
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.5.0
+      - name: Set up Dart
+        if: matrix.framework == 'dox'
+        uses: dart-lang/setup-dart@v1
+        with:
+          sdk: 3.14.4
+      - name: Install Bun dependencies
+        run: bun install --frozen-lockfile
+      - name: Install Dart dependencies
+        if: matrix.framework == 'dox'
+        working-directory: apps/dox
+        run: dart pub get --enforce-lockfile
+      - name: Static checks
+        run: |
+          if [ "${{ matrix.framework }}" = "dox" ]; then
+            cd apps/dox
+            dart analyze
+          else
+            bun run typecheck
+          fi
+      - name: Source CRUD tests
+        run: bun test tests/crud.test.ts
+      - name: Build AOT
+        run: |
+          if [ "${{ matrix.framework }}" = "dox" ]; then
+            cd apps/dox
+            dart build cli --output build/cli --target bin/server.dart
+          else
+            mkdir -p dist/aot
+            bun build apps/${{ matrix.framework }}/server.ts --compile --aot --minify --outfile dist/aot/${{ matrix.framework }}
+          fi
+      - name: AOT CRUD tests
+        env:
+          TEST_AOT: '1'
+        run: bun test tests/crud.test.ts
+      - name: Deliver Bun artifact
+        if: matrix.framework != 'dox'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.framework }}-linux-aot
+          path: dist/aot/${{ matrix.framework }}
+          if-no-files-found: error
+      - name: Deliver Dox artifact
+        if: matrix.framework == 'dox'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dox-linux-aot
+          path: apps/dox/build/cli/bundle/
+          if-no-files-found: error
